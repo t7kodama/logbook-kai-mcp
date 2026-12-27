@@ -5,11 +5,11 @@
   "version": "0.3.0",
   "description": "航海日誌が受け取った艦これの艦隊データを、読み取り専用で Claude に渡します。航海日誌に logbook-mcp-plugin.jar を入れて使います。",
   "author": {
-    "name": "kodamaAtomic"
+    "name": "t7kodama"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/kodamaAtomic/logbook-kai-mcp"
+    "url": "https://github.com/t7kodama/logbook-kai-mcp"
   },
   "license": "MIT",
   "server": {
